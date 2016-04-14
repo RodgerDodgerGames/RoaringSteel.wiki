@@ -1,5 +1,3 @@
-# Some Resources
-
 **API Directory**
 * [Programmable Web](http://www.programmableweb.com/apis/directory)
 
