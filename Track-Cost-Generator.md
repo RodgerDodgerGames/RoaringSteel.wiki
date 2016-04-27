@@ -2,7 +2,9 @@ This page should be used to identify resources, data layers, methods, etc. that 
 
 ####Layers
 
-**slope, land use / land cover**  
+**slope** - http://landfire.cr.usgs.gov/arcgis/rest/services/Landfire/US_other/MapServer/4  
+
+**land use / land cover**  
 **water**  
     - rivers for bridges  
     - bodies of water for unbuildable
